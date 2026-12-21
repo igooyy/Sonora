@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Warm amber & muted cyan spotlights matching Panggung Malam -->
+    <radialGradient id="amberSpot" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#e89c46" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#b84a32" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0b0908" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanRim" cx="84%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#53a9ae" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0b0908" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="48%" stop-color="#0b0908" stop-opacity="0" />
+      <stop offset="100%" stop-color="#040302" stop-opacity="0.72" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e89c46" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e89c46" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#e89c46" stop-opacity="0" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.065" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- Base warm obsidian canvas -->
+  <rect width="1200" height="630" fill="#0b0908" />
+  <rect width="1200" height="630" fill="url(#amberSpot)" />
+  <rect width="1200" height="630" fill="url(#cyanRim)" />
+
+  <!-- Subtle concentric vinyl grooves centered behind text -->
+  <g fill="none" stroke="#f3ece1" stroke-opacity="0.055" stroke-width="1">
+    <circle cx="600" cy="315" r="190" />
+    <circle cx="600" cy="315" r="228" />
+    <circle cx="600" cy="315" r="266" />
+    <circle cx="600" cy="315" r="304" />
+    <circle cx="600" cy="315" r="342" />
+    <circle cx="600" cy="315" r="380" />
+    <circle cx="600" cy="315" r="418" />
+  </g>
+
+  <!-- Subtle amber soundwave arc -->
+  <path
+    d="M80 315 C190 315, 220 276, 300 296 C360 312, 410 340, 490 315 M710 315 C790 290, 840 318, 900 334 C980 354, 1010 315, 1120 315"
+    fill="none"
+    stroke="#e89c46"
+    stroke-opacity="0.34"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M80 315 C180 315, 240 342, 320 326 C390 312, 430 296, 490 315 M710 315 C770 334, 810 318, 880 304 C960 288, 1020 315, 1120 315"
+    fill="none"
+    stroke="#53a9ae"
+    stroke-opacity="0.22"
+    stroke-width="1.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Poster hairline frame -->
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#f3ece1" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Corner frame ticks -->
+  <g stroke="#e89c46" stroke-opacity="0.65" stroke-width="2">
+    <path d="M34 58 V34 H58" fill="none" />
+    <path d="M1142 34 H1166 V58" fill="none" />
+    <path d="M34 572 V596 H58" fill="none" />
+    <path d="M1142 596 H1166 V572" fill="none" />
+  </g>
+
+  <!-- Safe center area content -->
+  <g text-anchor="middle">
+    <!-- Quiet kicker -->
+    <text
+      x="600"
+      y="206"
+      fill="#e89c46"
+      font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif"
+      font-size="16"
+      font-weight="600"
+      letter-spacing="4.2"
+    >
+      MUSIK INDIE INDONESIA
+    </text>
+
+    <!-- Primary wordmark -->
+    <text
+      x="600"
+      y="336"
+      fill="#f3ece1"
+      font-family="'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif"
+      font-size="136"
+      font-weight="800"
+      letter-spacing="-4"
+    >
+      SONORA
+    </text>
+
+    <!-- Fine amber divider rule -->
+    <rect x="400" y="366" width="400" height="1.5" fill="url(#accentLine)" />
+
+    <!-- Tagline -->
+    <text
+      x="600"
+      y="420"
+      fill="#f3ece1"
+      fill-opacity="0.9"
+      font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif"
+      font-size="30"
+      font-weight="500"
+      letter-spacing="-0.4"
+    >
+      Dengar yang belum didengar <tspan fill="#e89c46" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="35">siapa-siapa.</tspan>
+    </text>
+
+    <!-- Quiet meta footer line -->
+    <text
+      x="600"
+      y="474"
+      fill="#a6998a"
+      font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif"
+      font-size="17"
+      font-weight="400"
+      letter-spacing="0.6"
+    >
+      Sesi 30 detik  ·  Kaset pribadi  ·  Jadwal gig lokal
+    </text>
+  </g>
+
+  <!-- Subtle vignette & static film grain -->
+  <rect width="1200" height="630" fill="url(#vignette)" />
+  <rect width="1200" height="630" filter="url(#grain)" opacity="0.9" />
+</svg>
