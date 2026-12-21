@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Platform penemuan musik indie Indonesia lewat sesi 30 detik, kaset pribadi, dan jadwal gig lokal dengan pengalaman visual sinematik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
